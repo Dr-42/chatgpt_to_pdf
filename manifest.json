@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT to PDF/Markdown Exporter",
+  "version": "1.0",
+  "description": "Export ChatGPT and Gemini conversations to PDF or Markdown.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": ["https://chatgpt.com/*", "https://gemini.google.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["lib/html2pdf.bundle.min.js", "lib/turndown.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
